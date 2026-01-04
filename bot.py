@@ -106,7 +106,7 @@ def minecraft_join_flood(ip, port, duration):
 ATTACK_METHODS = {
     "udp": udp_flood,
     "pps": pps_flood,
-    "tcp": tcp_flood,
+    "tcp": attack_tcp,
     "mc-motd": minecraft_motd_flood,
     "mc-join": minecraft_join_flood,
 }
